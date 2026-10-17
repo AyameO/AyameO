@@ -1,4 +1,4 @@
-# Ayame OTSUKI a.k.a @AyameO
+# Ayame Otsuki a.k.a @AyameO
 
 ### 👩🏻‍💻 About Me
 - 💼 **Role**: Data Scientist / Software and System Engineer
