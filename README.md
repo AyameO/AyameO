@@ -2,9 +2,7 @@
 
 ### 👩🏻‍💻 About Me
 - 💼 **Role**: Data Scientist / Software and System Engineer
-- 🎓 **Education**: Incoming Graduate Student (Starting in 2027)
-- 🦉 **Research Theme**: 
-  > *Data-Driven Protected Area Selection Using Spatial Analysis and SDM for Biodiversity Conservation.*
+- 🌐 **Volunteering**: Humanitarian OpenStreetMap Team, CrisisMappers Japan
 
 ---
 
